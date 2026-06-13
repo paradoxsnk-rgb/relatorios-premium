@@ -40,3 +40,4 @@ Acesse o dashboard em `/` e clique em qualquer relatório para visualizar.
 
 ---
 Manu Devs · Assistente IA
+# Deploy automático ativado
